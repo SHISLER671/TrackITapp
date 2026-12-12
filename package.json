@@ -22,7 +22,7 @@
     "ethers-aws-kms-signer": "latest",
     "html5-qrcode": "latest",
     "lucide-react": "^0.454.0",
-    "next": "15.2.4",
+    "next": "15.5.29",
     "next-themes": "latest",
     "qrcode": "latest",
     "react": "^19",
